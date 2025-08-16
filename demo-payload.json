@@ -1,0 +1,31 @@
+{
+  "site": {
+    "base_url": "https://your-wp-site.test",
+    "auth": {
+      "type": "app_password",
+      "username": "editor@example.com",
+      "password": "APP_PASSWORD"
+    }
+  },
+  "status": "draft",
+  "style_profile_id": "default",
+  "article": {
+    "title": "Why Hybrid Beats Plugin\u2011Only for AI\u2011Powered Publishing",
+    "body_markdown": "# Hybrid > Plugin\n\nYour intro paragraph\u2026\n\n## Section One\nSome text\u2026\n\n## Section Two\nSome more text\u2026",
+    "tags": [
+      "ai",
+      "wordpress"
+    ],
+    "categories": [
+      "Engineering"
+    ],
+    "excerpt": "A pragmatic path to dopamine\u2011friendly publishing.",
+    "slug": "hybrid-beats-plugin"
+  },
+  "seo": {
+    "title_tag": null,
+    "meta_description": null,
+    "canonical": null
+  },
+  "use_plugin_ingest": false
+}
